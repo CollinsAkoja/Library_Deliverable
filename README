@@ -1,0 +1,120 @@
+# Simple Python Library Management System
+
+## Overview
+This project is a simple **Library Management System** written in Python using object-oriented programming.  
+It demonstrates how to create and use classes, manage objects, and perform basic operations such as:
+
+- Adding books to a library  
+- Searching books by title or author  
+- Borrowing books  
+- Returning books  
+- Displaying all books in the library  
+
+The program is designed for beginners learning Python classes and methods.
+
+---
+
+## Features
+
+- Book class with:
+  - Title and author attributes
+  - Availability status
+  - Borrow and return methods
+
+- Library class with:
+  - Book collection storage
+  - Add book functionality
+  - Search by title
+  - Search by author
+  - Borrow book system
+  - Return book system
+  - Display all books
+
+---
+
+## Project Structure
+library_project/
+│
+├── main.py # Contains Book and Library classes and demonstration code
+└── README.md
+
+---
+
+## How It Works
+
+### 1. Book Class
+The `Book` class represents a single book with:
+- Title
+- Author
+- Availability status
+
+Methods:
+- `borrow()` – Marks the book as borrowed  
+- `return_book()` – Marks the book as returned  
+- `__str__()` – Displays book information
+
+---
+
+### 2. Library Class
+The `Library` class manages multiple books using a list.
+
+Methods:
+- `add_book()` – Adds a new book  
+- `search_by_title()` – Finds books using title keywords  
+- `search_by_author()` – Finds books by author  
+- `borrow_book()` – Borrows a book using its title  
+- `return_book()` – Returns a book  
+- `show_all_books()` – Displays all books
+
+---
+
+## How to Run the Program
+
+1. Install Python (version 3.x recommended)
+2. Save the code in a file named:
+
+---
+main.py
+3. Run the program:
+
+```bash
+python main.py
+
+``````````
+Example Operations Demonstrated
+
+Creating book objects
+
+Adding books to the library
+
+Searching for Python-related books
+
+Borrowing Clean Code
+
+Returning Clean Code
+
+Displaying updated library status
+
+Learning Concepts Covered
+
+Python classes and objects
+```````
+```````
+Constructors (__init__)
+
+Methods
+
+Lists
+
+Conditional statements
+
+String handling
+
+Basic object-oriented design
+```````
+```````
+Author
+
+Collin Akoja Nathaniels
+`````````
+
